@@ -1,0 +1,50 @@
+# =============================================================================
+# TPHH: Tibetan Plateau Hydro-History Dataset
+# Pinned dependencies for exact reproduction
+# =============================================================================
+# Install: pip install -r requirements.txt
+#
+# PyTorch must match your CUDA/driver version.
+# The versions below are for CUDA 12.x. If you use a different CUDA version,
+# adjust torch/torchvision accordingly: https://pytorch.org/get-started/locally/
+# =============================================================================
+
+# --- Deep Learning Framework (CUDA 12.x) ---
+torch==2.6.0
+torchvision==0.21.0
+timm==0.5.4
+
+# --- Geospatial I/O & Processing ---
+cartopy==0.24.1
+cftime==1.6.4.post1
+dask==2025.3.0
+geopandas==1.1.1
+rasterio==1.4.3
+regionmask==0.13.0
+rioxarray>=0.14.0
+shapely==2.1.1
+xarray==2025.3.1
+
+# --- Numerical & Scientific Computing ---
+numpy==2.2.4
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.15.2
+
+# --- Training Data Pipeline ---
+tqdm==4.67.1
+webdataset==0.2.111
+
+# --- Visualization ---
+matplotlib==3.10.1
+Pillow==11.2.0
+
+# --- Statistical Tests & Atmospheric Science ---
+metpy==1.7.0
+pyhomogeneity==1.1
+pymannkendall==1.4.3
+statsmodels==0.14.6
+
+# --- Utilities ---
+python-dateutil==2.9.0.post0
+requests==2.32.3
