@@ -122,7 +122,7 @@ Prepares input-only WebDataset shards for the 1901–1978 period (936 months).
 
 TibetNet V2 is a hybrid deep learning model:
 
-**AFNONet** (Adaptive Fourier Neural Operator Network): A vision-transformer backbone operating in the Fourier domain. Uses 8x8 patch embedding (projecting to 768-dim), 12 transformer-style blocks, and a bilinear-upsampling decoder head. Each block: LayerNorm -> 2D FFT -> learned complex linear transforms -> IFFT -> LayerNorm -> MLP, with residual connections.
+**AFNONet** (Adaptive Fourier Neural Operator Network): A vision-transformer backbone operating in the Fourier domain, adapted from the [OpenCastKit](https://github.com/hfailab/opencastkit) (FourCastNet) architecture. Uses 8x8 patch embedding (projecting to 768-dim), 12 transformer-style blocks, and a bilinear-upsampling decoder head. Each block: LayerNorm -> 2D FFT -> learned complex linear transforms -> IFFT -> LayerNorm -> MLP, with residual connections.
 
 **UNet** (optional): A 5-level encoder-decoder with VGG-style convolutional blocks and skip connections.
 
@@ -283,6 +283,10 @@ WebDataset stores samples as tar archives (up to 100 per shard), enabling effici
 The final TPHH dataset (1901–2023) will be deposited at a public data repository upon paper acceptance.
 
 ---
+
+## Acknowledgments
+
+This project builds upon the [OpenCastKit](https://github.com/hfailab/opencastkit) codebase developed by HFAiLab. The model architecture (`AFNONet`), training utilities (`utils/params.py`, `utils/tools.py`), and training pipeline (`train_cru_dem_2_tpmfd_V2.py`) are adapted from OpenCastKit. We thank the OpenCastKit authors for making their implementation publicly available.
 
 ## Citation
 
