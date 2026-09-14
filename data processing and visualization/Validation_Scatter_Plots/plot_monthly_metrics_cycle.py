@@ -8,7 +8,7 @@ import geopandas as gpd
 import regionmask
 
 # --- 1. 配置部分 ---
-BASE_DIR = '../../GEE_MOD09GQ/build_model/tibetnet/cru_dem_2_tpmfd_3var_grid_norm_V2.1/'
+BASE_DIR = '../../GEE_MOD09GQ/build_model/tibetnet/cru_2_tpmfd_3var_grid_norm_V2.1/'
 # 将输出重定向到一个新的文件夹，并指定最终的文件名
 OUTPUT_FILENAME = 'figure_4_2_NEW_SUMMARY_PLOT.png'
 SHP_PATH = '../TPBoundary_HF/TPBoundary_HF.shp'

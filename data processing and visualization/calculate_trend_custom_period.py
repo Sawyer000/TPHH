@@ -24,7 +24,7 @@ lon_range = slice(72.04, 105.6455)
 
 # !! 请修改为您数据的实际路径 !!
 TRUE_NC_DIR = '../TPMFD/TPMFD'
-RECON_DIR = './1901-1978/cru_dem_2_tpmfd_3var_grid_norm_V2.1/' 
+RECON_DIR = './1901-1978/cru_2_tpmfd_3var_grid_norm_V2.1/' 
 SHP_FILE_PATH = 'TPBoundary_HF/TPBoundary_HF.shp'
 
 VARIABLE_INFO = {
@@ -99,7 +99,7 @@ def read_full_dataset():
             recon_mean[var] = np.mean(stacked, axis=0)
         else:
              # fallback
-             fallback_path = os.path.join(RECON_DIR, 'reconstructed_1901-1978_ensemble_mean_cru_dem_2_tpmfd_3var_grid_norm_V2.1.nc')
+             fallback_path = os.path.join(RECON_DIR, 'reconstructed_1901-1978_ensemble_mean_cru_2_tpmfd_3var_grid_norm_V2.1.nc')
              if os.path.exists(fallback_path):
                  print(f"    (Fallback: Reading {fallback_path})")
                  with xr.open_dataset(fallback_path) as ds:
@@ -159,7 +159,7 @@ def read_full_dataset():
     return full_data, full_time, spatial_mask
 
 # ----------------------
-# 3. 核心计算逻辑 (修改版)
+# 3. 核心计算逻辑
 # ----------------------
 
 def calculate_annual_trend(data_dict, time_index, spatial_mask, start_year, end_year):

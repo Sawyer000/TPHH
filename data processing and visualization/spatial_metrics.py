@@ -10,7 +10,7 @@ import regionmask
 import copy
 
 # --- 1. 配置部分 ---
-BASE_DIR = '../GEE_MOD09GQ/build_model/tibetnet/cru_dem_2_tpmfd_3var_grid_norm_V2.1/'
+BASE_DIR = '../GEE_MOD09GQ/build_model/tibetnet/cru_2_tpmfd_3var_grid_norm_V2.1/'
 OUTPUT_DIR = Path('./Spatial_Metric_Maps')
 SHP_FILE_PATH = 'TPBoundary_HF/TPBoundary_HF.shp'
 

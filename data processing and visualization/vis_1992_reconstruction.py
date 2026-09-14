@@ -8,7 +8,7 @@ import pandas as pd  # <--- 🟢 修复点：确保在这里导入 pandas
 
 # ================= 配置部分 =================
 # 输入文件路径
-NC_FILE_PATH = 'ESSD_OOF/ESSD_OOF_1979_2023_cru_dem_2_tpmfd_3var_grid_norm_V2.1.nc'
+NC_FILE_PATH = 'ESSD_OOF/ESSD_OOF_1979_2023_cru_2_tpmfd_3var_grid_norm_V2.1.nc'
 
 # 青藏高原边界文件
 SHP_FILE_PATH = 'TPBoundary_HF/TPBoundary_HF.shp'

@@ -1,10 +1,10 @@
 # TPHH: A long-term (1901–2023) high-resolution (1/30°) near-surface humidity dataset for the Tibetan Plateau generated via spatial downscaling based on hybrid-structure deep learning
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![DOI](https://img.shields.io/badge/DOI-10.5194/essd--18--6763--2026-blue)](https://doi.org/10.5194/essd-18-6763-2026) [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281/zenodo.22690805-blue)](https://doi.org/10.5281/zenodo.22690805)
 
 Official PyTorch implementation and code repository for the TPHH dataset. TPHH provides a monthly 1/30° gridded reconstruction of near-surface air temperature, specific humidity, and surface pressure over the Tibetan Plateau spanning 1901–2023.
 
-> **Paper:** Jin, Z., Chen, Z., You, Q., et al. (2026). TPHH: A long-term (1901–2023) high-resolution (1/30°) near-surface humidity dataset for the Tibetan Plateau generated via spatial downscaling based on hybrid-structure deep learning. *Earth System Science Data Discussions*, 2026, 1–28.
+> **Paper:** Jin, Z., Chen, Z., You, Q., Liu, Z., Zhang, J., Hu, H., Chen, P., Liu, X., Wang, Z., Wang, K., Lian, S., and Kang, S. (2026). TPHH: A long-term (1901–2023) high-resolution (1/30°) near-surface humidity dataset for the Tibetan Plateau generated via spatial downscaling based on hybrid-structure deep learning. *Earth System Science Data*, 18(9), 6763–6781. https://doi.org/10.5194/essd-18-6763-2026
 
 ---
 
@@ -282,7 +282,7 @@ WebDataset stores samples as tar archives (up to 100 per shard), enabling effici
 | NASA DEM | https://earthdata.nasa.gov/ |
 | CMA Station Data | http://data.cma.cn/ |
 
-The final TPHH dataset (1901–2023) will be deposited at a public data repository upon paper acceptance.
+The final TPHH dataset (1901–2023) is publicly available at Zenodo: https://doi.org/10.5281/zenodo.22690805
 
 ---
 
@@ -294,17 +294,20 @@ This project builds upon the [OpenCastKit](https://github.com/hfailab/opencastki
 
 If you use this code or the TPHH dataset, please cite:
 
-> Jin, Z., Chen, Z., You, Q., Liu, Z., Zhang, J., Hu, H., Chen, P., Liu, X., Wang, Z., Wang, K., et al. (2026). TPHH: A long-term (1901–2023) high-resolution (1/30°) near-surface humidity dataset for the Tibetan Plateau generated via spatial downscaling based on hybrid-structure deep learning. *Earth System Science Data Discussions*, 2026, 1–28.
+> Jin, Z., Chen, Z., You, Q., Liu, Z., Zhang, J., Hu, H., Chen, P., Liu, X., Wang, Z., Wang, K., Lian, S., and Kang, S. (2026). TPHH: A long-term (1901–2023) high-resolution (1/30°) near-surface humidity dataset for the Tibetan Plateau generated via spatial downscaling based on hybrid-structure deep learning. *Earth System Science Data*, 18(9), 6763–6781. https://doi.org/10.5194/essd-18-6763-2026
 
 BibTeX:
 
 ```bibtex
 @article{jin2026tphh,
   title={TPHH: A long-term (1901--2023) high-resolution (1/30°) near-surface humidity dataset for the Tibetan Plateau generated via spatial downscaling based on hybrid-structure deep learning},
-  author={Jin, Zheng and Chen, Zezhou and You, Qinglong and Liu, Zhaoxiang and Zhang, Jintao and Hu, Huan and Chen, Ping and Liu, Xiang and Wang, Zipeng and Wang, Kai and others},
-  journal={Earth System Science Data Discussions},
-  volume={2026},
-  pages={1--28},
+  author={Jin, Zheng and Chen, Zezhou and You, Qinglong and Liu, Zhaoxiang and Zhang, Jintao and Hu, Huan and Chen, Ping and Liu, Xiang and Wang, Zipeng and Wang, Kai and Lian, Shiguo and Kang, Shichang},
+  journal={Earth System Science Data},
+  volume={18},
+  number={9},
+  pages={6763--6781},
+  doi={10.5194/essd-18-6763-2026},
+  url={https://essd.copernicus.org/articles/18/6763/2026/},
   year={2026},
   publisher={G{\"o}ttingen, Germany}
 }
